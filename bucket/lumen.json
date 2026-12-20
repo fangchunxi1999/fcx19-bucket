@@ -1,0 +1,91 @@
+{
+    "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
+    "version": "2.2.0",
+    "description": "Unofficial Google Photos desktop uploader built with Rust and Tauri (Material 3 UI)",
+    "homepage": "https://github.com/Reiux/Lumen",
+    "license": "MIT",
+    "notes": [
+        "Lumen is unsigned, so Windows SmartScreen may warn on first launch.",
+        "Requires the Microsoft Edge WebView2 runtime (preinstalled on Windows 11 and current Windows 10).",
+        "Sign-in instructions: https://github.com/Reiux/Lumen#sign-in"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Reiux/Lumen/releases/download/v2.2.0/lumen_2.2.0_windows_x64.exe",
+            "hash": "788a552a28554fdbc1ca78f1f922257b9809cd3b5fcdba408bba13cd8a48ad25",
+            "bin": [
+                [
+                    "lumen_2.2.0_windows_x64.exe",
+                    "lumen"
+                ]
+            ],
+            "shortcuts": [
+                [
+                    "lumen_2.2.0_windows_x64.exe",
+                    "Lumen"
+                ]
+            ]
+        },
+        "arm64": {
+            "url": "https://github.com/Reiux/Lumen/releases/download/v2.2.0/lumen_2.2.0_windows_arm64.exe",
+            "hash": "6b30355f2c8a350ff24d98349ffc7f3f81794ffac2b9c561ffe3ff443ffe1f8f",
+            "bin": [
+                [
+                    "lumen_2.2.0_windows_arm64.exe",
+                    "lumen"
+                ]
+            ],
+            "shortcuts": [
+                [
+                    "lumen_2.2.0_windows_arm64.exe",
+                    "Lumen"
+                ]
+            ]
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/Reiux/Lumen"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Reiux/Lumen/releases/download/v$version/lumen_$version_windows_x64.exe",
+                "hash": {
+                    "url": "$baseurl/SHA256SUMS.txt",
+                    "regex": "([a-fA-F0-9]{64})\\s+lumen_[0-9.]+_windows_x64\\.exe"
+                },
+                "bin": [
+                    [
+                        "lumen_$version_windows_x64.exe",
+                        "lumen"
+                    ]
+                ],
+                "shortcuts": [
+                    [
+                        "lumen_$version_windows_x64.exe",
+                        "Lumen"
+                    ]
+                ]
+            },
+            "arm64": {
+                "url": "https://github.com/Reiux/Lumen/releases/download/v$version/lumen_$version_windows_arm64.exe",
+                "hash": {
+                    "url": "$baseurl/SHA256SUMS.txt",
+                    "regex": "([a-fA-F0-9]{64})\\s+lumen_[0-9.]+_windows_arm64\\.exe"
+                },
+                "bin": [
+                    [
+                        "lumen_$version_windows_arm64.exe",
+                        "lumen"
+                    ]
+                ],
+                "shortcuts": [
+                    [
+                        "lumen_$version_windows_arm64.exe",
+                        "Lumen"
+                    ]
+                ]
+            }
+        }
+    }
+}
