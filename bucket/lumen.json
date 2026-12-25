@@ -1,6 +1,6 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "2.2.0",
+    "version": "2.2.1",
     "description": "Unofficial Google Photos desktop uploader built with Rust and Tauri (Material 3 UI)",
     "homepage": "https://github.com/Reiux/Lumen",
     "license": "MIT",
@@ -11,33 +11,33 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Reiux/Lumen/releases/download/v2.2.0/lumen_2.2.0_windows_x64.exe",
-            "hash": "788a552a28554fdbc1ca78f1f922257b9809cd3b5fcdba408bba13cd8a48ad25",
+            "url": "https://github.com/Reiux/Lumen/releases/download/v2.2.1/lumen_2.2.1_windows_x64.exe",
+            "hash": "282eab2d0d0f252f938621d92ae87cc417002ea0e922c370783d01b43a19ad2c",
             "bin": [
                 [
-                    "lumen_2.2.0_windows_x64.exe",
+                    "lumen_2.2.1_windows_x64.exe",
                     "lumen"
                 ]
             ],
             "shortcuts": [
                 [
-                    "lumen_2.2.0_windows_x64.exe",
+                    "lumen_2.2.1_windows_x64.exe",
                     "Lumen"
                 ]
             ]
         },
         "arm64": {
-            "url": "https://github.com/Reiux/Lumen/releases/download/v2.2.0/lumen_2.2.0_windows_arm64.exe",
-            "hash": "6b30355f2c8a350ff24d98349ffc7f3f81794ffac2b9c561ffe3ff443ffe1f8f",
+            "url": "https://github.com/Reiux/Lumen/releases/download/v2.2.1/lumen_2.2.1_windows_arm64.exe",
+            "hash": "1c04165e0316ee67ed7248d84ad37a64907cb76847181334301b3fa383108955",
             "bin": [
                 [
-                    "lumen_2.2.0_windows_arm64.exe",
+                    "lumen_2.2.1_windows_arm64.exe",
                     "lumen"
                 ]
             ],
             "shortcuts": [
                 [
-                    "lumen_2.2.0_windows_arm64.exe",
+                    "lumen_2.2.1_windows_arm64.exe",
                     "Lumen"
                 ]
             ]
